@@ -1,0 +1,66 @@
+.pageShell {
+  --accent: #c84f79;
+  --accent-deep: #b53c68;
+  --text-heading: #5b4460;
+  --text-soft: #6f6675;
+  --font-heading: 'Georgia', 'Times New Roman', ui-serif, serif;
+  --font-body: 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+
+  position: relative;
+  min-height: 100vh;
+  padding: 1.1rem 0.85rem 2rem;
+  background:
+    radial-gradient(circle at 20% 18%, rgba(226, 219, 255, 0.82), transparent 28%),
+    radial-gradient(circle at 76% 11%, rgba(255, 228, 239, 0.88), transparent 25%),
+    radial-gradient(circle at 14% 84%, rgba(255, 229, 215, 0.74), transparent 22%),
+    linear-gradient(180deg, #faf4f0 0%, #fff8f5 48%, #fffaf7 100%);
+  font-family: var(--font-heading);
+}
+
+.mobileFrame {
+  position: relative;
+  z-index: 1;
+  max-width: 27rem;
+  margin: 0 auto;
+}
+
+.screen {
+  min-height: calc(100vh - 3.1rem);
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.transitionLayer {
+  animation: screenFade 450ms ease;
+}
+
+@keyframes screenFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 700px) {
+  .pageShell {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+  }
+
+  .mobileFrame {
+    max-width: 28rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .transitionLayer {
+    animation: none;
+  }
+}

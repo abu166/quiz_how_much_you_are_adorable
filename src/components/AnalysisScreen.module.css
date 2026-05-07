@@ -1,0 +1,193 @@
+.analysisCard {
+  position: relative;
+  overflow: hidden;
+  padding: 1.7rem 1rem 1.4rem;
+  border-radius: 2.2rem;
+  background: rgba(255, 251, 248, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 24px 58px rgba(176, 116, 135, 0.14);
+  backdrop-filter: blur(18px);
+}
+
+.sparkleTop,
+.sparkleSide {
+  position: absolute;
+  color: rgba(255, 203, 124, 0.95);
+}
+
+.sparkleTop {
+  right: 1.3rem;
+  top: 1.4rem;
+}
+
+.sparkleSide {
+  right: 1rem;
+  top: 50%;
+}
+
+.title {
+  margin: 0 0 1.5rem;
+  text-align: center;
+  color: var(--accent);
+  font-size: clamp(2rem, 6vw, 2.6rem);
+}
+
+.lines {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.25rem 0;
+}
+
+.line {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.85rem;
+  align-items: start;
+  padding: 0.25rem 0.1rem;
+  color: rgba(106, 93, 110, 0.32);
+  font: 600 1.12rem/1.45 var(--font-body);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 340ms ease, transform 340ms ease, color 340ms ease;
+}
+
+.lineVisible {
+  opacity: 1;
+  transform: translateY(0);
+  color: var(--text-soft);
+}
+
+.icon {
+  font-size: 1.25rem;
+}
+
+.bottle {
+  position: relative;
+  width: 5.6rem;
+  height: 8rem;
+  margin: 1rem auto 1.2rem;
+}
+
+.cork {
+  width: 1.8rem;
+  height: 1rem;
+  margin: 0 auto;
+  border-radius: 0.45rem 0.45rem 0.2rem 0.2rem;
+  background: linear-gradient(180deg, #d6b08e, #b88f68);
+}
+
+.bottle::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0.8rem;
+  width: 2rem;
+  height: 1.4rem;
+  transform: translateX(-50%);
+  border-radius: 0.6rem;
+  background: rgba(255, 241, 246, 0.85);
+  border: 1px solid rgba(244, 214, 225, 0.9);
+}
+
+.bottle::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 1.8rem;
+  width: 4.9rem;
+  height: 5.6rem;
+  transform: translateX(-50%);
+  border-radius: 1.8rem 1.8rem 2.2rem 2.2rem;
+  background: rgba(255, 247, 250, 0.62);
+  border: 1px solid rgba(247, 219, 227, 0.95);
+  box-shadow: inset 0 -12px 24px rgba(243, 155, 184, 0.1);
+}
+
+.liquid {
+  position: absolute;
+  left: 50%;
+  bottom: 0.7rem;
+  z-index: 1;
+  width: 4.25rem;
+  height: 2.8rem;
+  transform: translateX(-50%);
+  border-radius: 1.6rem 1.6rem 1.9rem 1.9rem;
+  background: linear-gradient(180deg, rgba(255, 213, 224, 0.95), rgba(232, 126, 161, 0.72));
+}
+
+.heart {
+  position: absolute;
+  inset: auto 0 1.9rem 0;
+  z-index: 2;
+  width: 1rem;
+  height: 1rem;
+  margin: auto;
+  border-radius: 0.2rem;
+  background: white;
+  transform: rotate(45deg);
+}
+
+.heart::before,
+.heart::after {
+  content: '';
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  background: white;
+  border-radius: 50%;
+}
+
+.heart::before {
+  left: -0.5rem;
+}
+
+.heart::after {
+  top: -0.5rem;
+}
+
+.bubbleOne,
+.bubbleTwo {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 244, 247, 0.8);
+}
+
+.bubbleOne {
+  width: 0.45rem;
+  height: 0.45rem;
+  right: 1rem;
+  top: 0.65rem;
+}
+
+.bubbleTwo {
+  width: 0.32rem;
+  height: 0.32rem;
+  left: 1.1rem;
+  top: 1.2rem;
+}
+
+.progressArea {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.progressTrack {
+  overflow: hidden;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: rgba(239, 225, 225, 0.94);
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #d05d86, #f3a6bf);
+  transition: width 240ms linear;
+}
+
+.progressLabel {
+  margin: 0;
+  text-align: center;
+  color: #c85b80;
+  font: 700 1.2rem/1 var(--font-body);
+}
